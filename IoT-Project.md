@@ -10,7 +10,14 @@
 * Data from ESP to Arduino is sent over UART
 
 
-### Code base:
+### Code Base:
 * [Arduino](https://github.com/michelheil/Arduino/tree/master/VisualStudio/ArduinoUno)
 * [ESP8266](https://github.com/michelheil/Arduino/tree/master/VisualStudio/ESP8266)
 * [SparkStreaming](https://github.com/michelheil/Arduino/tree/master/IoT-ESP8266_project/PC_IntelliJ)
+
+### Peripheral Devices:
+* AMG8833 (Infrared Camera 8x8)
+* DS3231 (Real Time Clock)
+* BME680 (Temperature, Pressure, Humidity, Air Quality)
+* 1602 LCD
+* Moisuture Sensors
