@@ -1,5 +1,7 @@
 ### Welcome to the Arduino wiki!
 
+https://guides.github.com/features/wikis/
+
 Currently there are the following sub-projects within the Arduino Repository:
 * **AMG8833:** This code has been developed in Atmel Studio 7 and is intended to read from a Adafruit AMG8833 device. The additional code helped to debug.
 * **ArduinoSketches:** This folder contains code for the Arduino IDE to program the ESP8266 device. It has some example code to (a) scan Wifi, (b) connect to WiFi, and (c) send date to a MQTT broker using the PubSubClient library.
