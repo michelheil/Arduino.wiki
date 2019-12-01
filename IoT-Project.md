@@ -20,4 +20,4 @@
 * DS3231 (Real Time Clock)
 * BME680 (Temperature, Pressure, Humidity, Air Quality)
 * 1602 LCD
-* Moisuture Sensors
+* Moisture Sensors
